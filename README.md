@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on:<br>Edge AI Projects, Real-Time Student Engagement Analytics, IoT Systems.<br><br>🤝 I’m looking to collaborate on:<br>Computer Vision, Embedded Systems, ML-Powered Applications.<br><br>🎓 I’m currently learning:<br>AI Engineering, Edge ML, Advanced CV pipelines.<br><br>💬 Ask me about:<br>Leadership, Team Management, AI, Machine Learning.<br><br>⚡ Fun fact:<br>I can read a room, online or offline, faster than most occupational hazard of growing up in the meme era.
+🔭 I’m currently working on:<br>Edge AI Projects, Real-Time Student Engagement Analytics, IoT Systems.<br><br>🤝 I’m looking to collaborate on:<br>Computer Vision, Embedded Systems, ML-Powered Applications.<br><br>🎓 I’m currently learning:<br>Python Full Stack Development, AI Engineering, Edge ML, Advanced CV pipelines.<br><br>💬 Ask me about:<br>Leadership, Team Management, AI, Machine Learning.<br><br>⚡ Fun fact:<br>I can read a room, online or offline, faster than most occupational hazard of growing up in the meme era.
 
 
 ## 🌐 Socials:
