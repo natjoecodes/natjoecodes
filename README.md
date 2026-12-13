@@ -2,7 +2,7 @@
 I’m currently working on:<br>Edge AI Projects, Real-Time Student Engagement Analytics, IoT Systems.<br><br> I’m looking to collaborate on:<br>Computer Vision, Embedded Systems, ML-Powered Applications.<br><br> I’m currently learning:<br>Python Full Stack Development, AI Engineering, Edge ML, Advanced CV pipelines.<br><br> Ask me about:<br>Leadership, Team Management, AI, Machine Learning.<br><br> Fun fact:<br>I can read a room, online or offline, faster than most occupational hazard of growing up in the meme era.
 
 
-## Socials:
+# Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/nathanjosev) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_nat_joe_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/natjoe) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/natjoegraphy) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/natjoegraphy) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/natjoegraphy) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nathanjosev@gmail.com) 
 
 # Tech Stack:
